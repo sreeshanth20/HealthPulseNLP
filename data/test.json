@@ -1,0 +1,553 @@
+{
+ "description": "Held-out, author-labelled SYNTHETIC test set. Not used for threshold selection. Not clinical data.",
+ "health": [
+  {
+   "text": "I have fever, loose motions and stomach pain for two days.",
+   "symptoms": [
+    "fever",
+    "diarrhoea",
+    "abdominal_pain"
+   ],
+   "negated": [],
+   "duration_days": 2
+  },
+  {
+   "text": "My son has been throwing up since yesterday and feels very weak.",
+   "symptoms": [
+    "vomiting",
+    "fatigue"
+   ],
+   "negated": [],
+   "duration_days": 1
+  },
+  {
+   "text": "Running a high temperature with shivering for 3 days",
+   "symptoms": [
+    "fever",
+    "chills"
+   ],
+   "negated": [],
+   "duration_days": 3
+  },
+  {
+   "text": "I keep rushing to the toilet with watery stools since last night",
+   "symptoms": [
+    "diarrhoea"
+   ],
+   "negated": [],
+   "duration_days": 0.5
+  },
+  {
+   "text": "Eyes are burning and I am coughing a lot for a week",
+   "symptoms": [
+    "eye_irritation",
+    "cough"
+   ],
+   "negated": [],
+   "duration_days": 7
+  },
+  {
+   "text": "I cannot breathe properly and there is a whistling sound in my chest",
+   "symptoms": [
+    "breathlessness",
+    "wheezing"
+   ],
+   "negated": [],
+   "duration_days": null
+  },
+  {
+   "text": "No fever, but I have a dry cough for 5 days",
+   "symptoms": [
+    "cough"
+   ],
+   "negated": [
+    "fever"
+   ],
+   "duration_days": 5
+  },
+  {
+   "text": "I do not have vomiting or diarrhoea, only a headache",
+   "symptoms": [
+    "headache"
+   ],
+   "negated": [
+    "vomiting",
+    "diarrhoea"
+   ],
+   "duration_days": null
+  },
+  {
+   "text": "Yellow eyes and dark urine, not feeling like eating anything",
+   "symptoms": [
+    "jaundice",
+    "loss_of_appetite"
+   ],
+   "negated": [],
+   "duration_days": null
+  },
+  {
+   "text": "severe joint pain and red spots on skin since 4 days",
+   "symptoms": [
+    "joint_body_pain",
+    "rash"
+   ],
+   "negated": [],
+   "duration_days": 4
+  },
+  {
+   "text": "vomitting and diarhea from past 2 days",
+   "symptoms": [
+    "vomiting",
+    "diarrhoea"
+   ],
+   "negated": [],
+   "duration_days": 2
+  },
+  {
+   "text": "My skin is very itchy after bathing",
+   "symptoms": [
+    "itching"
+   ],
+   "negated": [],
+   "duration_days": null
+  },
+  {
+   "text": "Feeling giddy and my mouth is completely dry, hardly passing urine",
+   "symptoms": [
+    "dizziness",
+    "dehydration"
+   ],
+   "negated": [],
+   "duration_days": null
+  },
+  {
+   "text": "A street dog bit my leg this morning",
+   "symptoms": [
+    "animal_bite"
+   ],
+   "negated": [],
+   "duration_days": null
+  },
+  {
+   "text": "I am unable to sleep at night for the past two weeks",
+   "symptoms": [
+    "sleep_disturbance"
+   ],
+   "negated": [],
+   "duration_days": 14
+  },
+  {
+   "text": "Throat is sore and scratchy, nose keeps running",
+   "symptoms": [
+    "sore_throat",
+    "sneezing"
+   ],
+   "negated": [],
+   "duration_days": null
+  },
+  {
+   "text": "Whole body aches and my head is pounding",
+   "symptoms": [
+    "joint_body_pain",
+    "headache"
+   ],
+   "negated": [],
+   "duration_days": null
+  },
+  {
+   "text": "My tummy has been cramping badly all day",
+   "symptoms": [
+    "abdominal_pain"
+   ],
+   "negated": [],
+   "duration_days": null
+  },
+  {
+   "text": "I feel like puking whenever I smell anything",
+   "symptoms": [
+    "nausea"
+   ],
+   "negated": [],
+   "duration_days": null
+  },
+  {
+   "text": "Child is burning up and shaking with cold",
+   "symptoms": [
+    "fever",
+    "chills"
+   ],
+   "negated": [],
+   "duration_days": null
+  },
+  {
+   "text": "Without any cough or breathing trouble, just tired all the time",
+   "symptoms": [
+    "fatigue"
+   ],
+   "negated": [
+    "cough",
+    "breathlessness"
+   ],
+   "duration_days": null
+  },
+  {
+   "text": "Fever has gone now but loose motion is still continuing",
+   "symptoms": [
+    "diarrhoea"
+   ],
+   "negated": [
+    "fever"
+   ],
+   "duration_days": null
+  },
+  {
+   "text": "I need information about vaccination timings",
+   "symptoms": [],
+   "negated": [],
+   "duration_days": null
+  },
+  {
+   "text": "My knee was injured while playing cricket last year, all fine now",
+   "symptoms": [],
+   "negated": [],
+   "duration_days": null
+  },
+  {
+   "text": "I am feeling perfectly healthy",
+   "symptoms": [],
+   "negated": [],
+   "duration_days": null
+  },
+  {
+   "text": "Gasping for air whenever I climb the stairs",
+   "symptoms": [
+    "breathlessness"
+   ],
+   "negated": [],
+   "duration_days": null
+  }
+ ],
+ "civic": [
+  {
+   "text": "Sewage is mixing with drinking water in my locality.",
+   "hazards": [
+    "water_contamination",
+    "sewage_overflow"
+   ]
+  },
+  {
+   "text": "The tap water is brown and smells foul since 3 days",
+   "hazards": [
+    "water_contamination"
+   ]
+  },
+  {
+   "text": "Gutter is overflowing onto the street outside our homes",
+   "hazards": [
+    "sewage_overflow"
+   ]
+  },
+  {
+   "text": "Rainwater has been standing in the empty plot for two weeks",
+   "hazards": [
+    "stagnant_water"
+   ]
+  },
+  {
+   "text": "Swarms of mosquitoes every evening near the canal",
+   "hazards": [
+    "mosquito_breeding"
+   ]
+  },
+  {
+   "text": "Factory chimneys release thick black fumes all night",
+   "hazards": [
+    "air_smoke"
+   ]
+  },
+  {
+   "text": "People are burning plastic and leaves near the school every day",
+   "hazards": [
+    "air_smoke"
+   ]
+  },
+  {
+   "text": "Construction work is throwing clouds of dust into our houses",
+   "hazards": [
+    "dust_pollution"
+   ]
+  },
+  {
+   "text": "Garbage has not been collected for ten days and is rotting",
+   "hazards": [
+    "garbage_accumulation"
+   ]
+  },
+  {
+   "text": "Our whole lane is submerged after last night's downpour",
+   "hazards": [
+    "flooding"
+   ]
+  },
+  {
+   "text": "The walls of the government quarters are covered in black fungus due to seepage",
+   "hazards": [
+    "damp_mould"
+   ]
+  },
+  {
+   "text": "A pack of stray dogs is chasing children near the park",
+   "hazards": [
+    "stray_animals"
+   ]
+  },
+  {
+   "text": "Roadside stalls are selling food kept uncovered with flies all over",
+   "hazards": [
+    "unsafe_food"
+   ]
+  },
+  {
+   "text": "Loudspeakers blare until 2 am every night",
+   "hazards": [
+    "noise"
+   ]
+  },
+  {
+   "text": "The streetlight on our road is not working",
+   "hazards": []
+  },
+  {
+   "text": "Big potholes on the main road are damaging vehicles",
+   "hazards": []
+  },
+  {
+   "text": "The bus stop bench is broken",
+   "hazards": []
+  },
+  {
+   "text": "Illegal parking blocks the lane every morning",
+   "hazards": []
+  },
+  {
+   "text": "What comes out of our kitchen pipe is muddy and has worms in it",
+   "hazards": [
+    "water_contamination"
+   ]
+  },
+  {
+   "text": "Heaps of trash piled up beside the market, nobody clears it",
+   "hazards": [
+    "garbage_accumulation"
+   ]
+  },
+  {
+   "text": "There is no stagnant water here, but the traffic signal is broken",
+   "hazards": []
+  },
+  {
+   "text": "Manhole is spilling filthy black liquid across the footpath",
+   "hazards": [
+    "sewage_overflow"
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "health": "I have had loose motions and vomiting for two days.",
+   "civic": "The tap water is dirty and smells of sewage.",
+   "km": 0.2,
+   "lag_days": 3,
+   "label": 1
+  },
+  {
+   "health": "My stomach is upset and I keep going to the washroom.",
+   "civic": "The tap water is dirty and smells of sewage.",
+   "km": 0.4,
+   "lag_days": 2,
+   "label": 1
+  },
+  {
+   "health": "Yellowish eyes, no appetite and tiredness.",
+   "civic": "The tap water is dirty and smells of sewage.",
+   "km": 0.3,
+   "lag_days": 20,
+   "label": 1
+  },
+  {
+   "health": "High fever with severe joint pain and rash since yesterday.",
+   "civic": "Drain water has been stagnant behind our building for ten days.",
+   "km": 0.3,
+   "lag_days": 12,
+   "label": 1
+  },
+  {
+   "health": "Shivering and temperature every evening.",
+   "civic": "Drain water has been stagnant behind our building for ten days.",
+   "km": 0.5,
+   "lag_days": 14,
+   "label": 1
+  },
+  {
+   "health": "Constant coughing and I struggle to breathe.",
+   "civic": "Thick smoke from burning waste fills our area every day.",
+   "km": 0.8,
+   "lag_days": 2,
+   "label": 1
+  },
+  {
+   "health": "My eyes sting and my throat hurts.",
+   "civic": "Thick smoke from burning waste fills our area every day.",
+   "km": 0.5,
+   "lag_days": 1,
+   "label": 1
+  },
+  {
+   "health": "Wheezing and sneezing whenever I am inside the house.",
+   "civic": "Black mould is spreading on damp walls in our flats.",
+   "km": 0.05,
+   "lag_days": 10,
+   "label": 1
+  },
+  {
+   "health": "I was bitten by a dog and the wound is bleeding.",
+   "civic": "Aggressive stray dogs roam our street.",
+   "km": 0.2,
+   "lag_days": 1,
+   "label": 1
+  },
+  {
+   "health": "Constant coughing and I struggle to breathe.",
+   "civic": "Dust from the demolition site covers everything.",
+   "km": 0.6,
+   "lag_days": 3,
+   "label": 1
+  },
+  {
+   "health": "Puking and cramps in the belly.",
+   "civic": "Sewage is overflowing into the lane near the hand pump.",
+   "km": 0.2,
+   "lag_days": 3,
+   "label": 1
+  },
+  {
+   "health": "Itchy red patches on my legs.",
+   "civic": "Knee deep flood water has not drained from our street.",
+   "km": 0.3,
+   "lag_days": 4,
+   "label": 1
+  },
+  {
+   "health": "I have had loose motions and vomiting for two days.",
+   "civic": "Thick smoke from burning waste fills our area every day.",
+   "km": 0.2,
+   "lag_days": 3,
+   "label": 0
+  },
+  {
+   "health": "Constant coughing and I struggle to breathe.",
+   "civic": "The tap water is dirty and smells of sewage.",
+   "km": 0.3,
+   "lag_days": 3,
+   "label": 0
+  },
+  {
+   "health": "I was bitten by a dog and the wound is bleeding.",
+   "civic": "Drain water has been stagnant behind our building for ten days.",
+   "km": 0.2,
+   "lag_days": 5,
+   "label": 0
+  },
+  {
+   "health": "I twisted my ankle and it is swollen.",
+   "civic": "The tap water is dirty and smells of sewage.",
+   "km": 0.1,
+   "lag_days": 2,
+   "label": 0
+  },
+  {
+   "health": "I have had loose motions and vomiting for two days.",
+   "civic": "The streetlight has been broken for a month.",
+   "km": 0.1,
+   "lag_days": 3,
+   "label": 0
+  },
+  {
+   "health": "High fever with severe joint pain and rash since yesterday.",
+   "civic": "Pothole on the main road needs repair.",
+   "km": 0.1,
+   "lag_days": 5,
+   "label": 0
+  },
+  {
+   "health": "I twisted my ankle and it is swollen.",
+   "civic": "Thick smoke from burning waste fills our area every day.",
+   "km": 0.3,
+   "lag_days": 2,
+   "label": 0
+  },
+  {
+   "health": "My eyes sting and my throat hurts.",
+   "civic": "Aggressive stray dogs roam our street.",
+   "km": 0.2,
+   "lag_days": 2,
+   "label": 0
+  },
+  {
+   "health": "High fever with severe joint pain and rash since yesterday.",
+   "civic": "Aggressive stray dogs roam our street.",
+   "km": 0.3,
+   "lag_days": 3,
+   "label": 0
+  },
+  {
+   "health": "I cannot sleep and I have a headache.",
+   "civic": "Drain water has been stagnant behind our building for ten days.",
+   "km": 0.2,
+   "lag_days": 5,
+   "label": 0
+  },
+  {
+   "health": "No diarrhoea or vomiting, I am fine.",
+   "civic": "The tap water is dirty and smells of sewage.",
+   "km": 0.1,
+   "lag_days": 2,
+   "label": 0
+  },
+  {
+   "health": "The water supply timing is convenient and I am healthy.",
+   "civic": "The tap water is dirty and smells of sewage.",
+   "km": 0.2,
+   "lag_days": 2,
+   "label": 0
+  },
+  {
+   "health": "I have had loose motions and vomiting for two days.",
+   "civic": "The tap water is dirty and smells of sewage.",
+   "km": 14.0,
+   "lag_days": 3,
+   "label": 0
+  },
+  {
+   "health": "Constant coughing and I struggle to breathe.",
+   "civic": "Thick smoke from burning waste fills our area every day.",
+   "km": 18.0,
+   "lag_days": 2,
+   "label": 0
+  },
+  {
+   "health": "I have had loose motions and vomiting for two days.",
+   "civic": "The tap water is dirty and smells of sewage.",
+   "km": 0.2,
+   "lag_days": -25,
+   "label": 0
+  },
+  {
+   "health": "High fever with severe joint pain and rash since yesterday.",
+   "civic": "Drain water has been stagnant behind our building for ten days.",
+   "km": 0.3,
+   "lag_days": 120,
+   "label": 0
+  }
+ ]
+}

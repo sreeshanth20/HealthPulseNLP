@@ -1,54 +1,26 @@
-# --- Python ---
-__pycache__/
-*.py[cod]
-*.egg-info/
-.eggs/
-build/
-dist/
-*.egg
+# Python virtual environments
 .venv/
 venv/
-env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
 .pytest_cache/
-.mypy_cache/
-.ruff_cache/
-.coverage
-coverage.xml
-htmlcov/
 
-# --- Node / Next.js ---
-node_modules/
-.next/
-out/
-.swc/
-*.tsbuildinfo
-next-env.d.ts
-
-# --- Environment & secrets ---
+# Environment variables and secrets
 .env
-.env.local
-.env.*.local
-*.pem
-*.key
+.env.*
+!.env.example
 
-# --- Databases & artifacts ---
-*.db
-*.sqlite
-*.sqlite3
-*.h5
-*.pt
-*.bin
-!ml/models/complaint_classifier/*.joblib
-backend/storage/
-backend/*.log
+# IDE settings
+.vscode/
+.idea/
 
-# --- OS / editor ---
+# Temporary files
+*.log
+*.tmp
+
+# System files
 .DS_Store
 Thumbs.db
-.idea/
-.vscode/
-
-# --- Misc ---
-*.log
-tmp/
-.cache/

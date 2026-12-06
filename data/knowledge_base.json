@@ -1,0 +1,968 @@
+{
+ "version": "1.0",
+ "note": "Curated summary for research prototyping. Weights (0-1) and lag/radius values are expert-style heuristic priors set by the developer, not epidemiological estimates.",
+ "symptoms": {
+  "fever": {
+   "name": "Fever",
+   "terms": [
+    "fever",
+    "feverish",
+    "high temperature",
+    "temperature",
+    "pyrexia",
+    "burning up"
+   ],
+   "exemplars": [
+    "I have a fever",
+    "my body temperature is very high",
+    "feeling hot and feverish"
+   ]
+  },
+  "diarrhoea": {
+   "name": "Diarrhoea",
+   "terms": [
+    "diarrhoea",
+    "diarrhea",
+    "loose motion",
+    "loose stool",
+    "watery stool",
+    "dysentery",
+    "running stomach",
+    "watery motion"
+   ],
+   "exemplars": [
+    "I have diarrhoea",
+    "passing watery stools again and again",
+    "frequent trips to the toilet with loose stool"
+   ]
+  },
+  "vomiting": {
+   "name": "Vomiting",
+   "terms": [
+    "vomit",
+    "vomiting",
+    "throw up",
+    "throwing up",
+    "puke",
+    "puking"
+   ],
+   "exemplars": [
+    "I am vomiting",
+    "I keep throwing up my food"
+   ]
+  },
+  "nausea": {
+   "name": "Nausea",
+   "terms": [
+    "nausea",
+    "nauseous",
+    "queasy",
+    "feel like vomiting",
+    "feel like puking",
+    "feel like throwing up"
+   ],
+   "exemplars": [
+    "I feel nauseous",
+    "I feel sick as if I am going to vomit"
+   ]
+  },
+  "abdominal_pain": {
+   "name": "Abdominal pain",
+   "terms": [
+    "stomach pain",
+    "stomach ache",
+    "stomachache",
+    "abdominal pain",
+    "stomach cramp",
+    "belly pain",
+    "tummy ache",
+    "pain in stomach",
+    "cramp in belly"
+   ],
+   "exemplars": [
+    "my stomach hurts",
+    "painful cramps in my abdomen"
+   ]
+  },
+  "dehydration": {
+   "name": "Dehydration",
+   "terms": [
+    "dehydration",
+    "dehydrated",
+    "dry mouth",
+    "mouth dry",
+    "very thirsty",
+    "not passing urine",
+    "passing urine less"
+   ],
+   "exemplars": [
+    "I am dehydrated",
+    "my mouth is dry and I am urinating very little"
+   ]
+  },
+  "jaundice": {
+   "name": "Jaundice",
+   "terms": [
+    "jaundice",
+    "yellow eye",
+    "yellow skin",
+    "yellowish eye",
+    "dark urine"
+   ],
+   "exemplars": [
+    "my eyes and skin have turned yellow",
+    "I have jaundice and dark coloured urine"
+   ]
+  },
+  "headache": {
+   "name": "Headache",
+   "terms": [
+    "headache",
+    "head ache",
+    "head pain",
+    "migraine",
+    "pain in head"
+   ],
+   "exemplars": [
+    "I have a headache",
+    "my head is hurting badly"
+   ]
+  },
+  "joint_body_pain": {
+   "name": "Joint / body pain",
+   "terms": [
+    "joint pain",
+    "body ache",
+    "body pain",
+    "muscle pain",
+    "joint ache",
+    "joint painful",
+    "body hurt"
+   ],
+   "exemplars": [
+    "my joints and muscles are aching",
+    "pain all over my body"
+   ]
+  },
+  "rash": {
+   "name": "Skin rash",
+   "terms": [
+    "rash",
+    "red spot",
+    "red patch",
+    "skin eruption",
+    "boil on skin",
+    "red bump"
+   ],
+   "exemplars": [
+    "a rash has appeared on my skin",
+    "red spots and bumps on my body"
+   ]
+  },
+  "itching": {
+   "name": "Itching / skin irritation",
+   "terms": [
+    "itch",
+    "itching",
+    "itchy",
+    "skin irritation",
+    "skin infection"
+   ],
+   "exemplars": [
+    "my skin is itching",
+    "irritation on my skin that makes me scratch"
+   ]
+  },
+  "cough": {
+   "name": "Cough",
+   "terms": [
+    "cough",
+    "coughing"
+   ],
+   "exemplars": [
+    "I have a cough",
+    "I keep coughing"
+   ]
+  },
+  "breathlessness": {
+   "name": "Breathing difficulty",
+   "terms": [
+    "breathlessness",
+    "breathless",
+    "shortness of breath",
+    "difficulty breathing",
+    "breathing difficulty",
+    "breathing problem",
+    "breathing trouble",
+    "cannot breathe",
+    "hard to breathe",
+    "struggle to breathe",
+    "suffocate",
+    "suffocation"
+   ],
+   "exemplars": [
+    "I have difficulty breathing",
+    "I am short of breath and gasping"
+   ]
+  },
+  "wheezing": {
+   "name": "Wheezing",
+   "terms": [
+    "wheeze",
+    "wheezing",
+    "whistling sound in chest",
+    "asthma attack"
+   ],
+   "exemplars": [
+    "I am wheezing",
+    "there is a whistling sound when I breathe"
+   ]
+  },
+  "sore_throat": {
+   "name": "Sore throat",
+   "terms": [
+    "sore throat",
+    "throat pain",
+    "throat irritation",
+    "throat sore",
+    "throat hurt",
+    "itchy throat"
+   ],
+   "exemplars": [
+    "my throat is sore",
+    "it hurts to swallow"
+   ]
+  },
+  "eye_irritation": {
+   "name": "Eye irritation",
+   "terms": [
+    "eye irritation",
+    "burning eye",
+    "watery eye",
+    "red eye",
+    "eye burn",
+    "eye sting",
+    "itchy eye",
+    "eye water"
+   ],
+   "exemplars": [
+    "my eyes are burning and watering",
+    "irritation in my eyes"
+   ]
+  },
+  "sneezing": {
+   "name": "Sneezing / runny nose",
+   "terms": [
+    "sneeze",
+    "sneezing",
+    "runny nose",
+    "blocked nose",
+    "nose run",
+    "nose keep running"
+   ],
+   "exemplars": [
+    "I keep sneezing and have a runny nose",
+    "my nose is blocked"
+   ]
+  },
+  "fatigue": {
+   "name": "Fatigue / weakness",
+   "terms": [
+    "fatigue",
+    "weakness",
+    "weak",
+    "tired",
+    "tiredness",
+    "exhausted",
+    "lethargic"
+   ],
+   "exemplars": [
+    "I feel very weak and tired",
+    "I have no energy at all"
+   ]
+  },
+  "chills": {
+   "name": "Chills",
+   "terms": [
+    "chill",
+    "shiver",
+    "shivering",
+    "rigor",
+    "shaking with cold"
+   ],
+   "exemplars": [
+    "I have chills and shivering",
+    "I am shaking with cold"
+   ]
+  },
+  "loss_of_appetite": {
+   "name": "Loss of appetite",
+   "terms": [
+    "loss of appetite",
+    "no appetite",
+    "not hungry",
+    "not feeling like eating",
+    "cannot eat"
+   ],
+   "exemplars": [
+    "I have lost my appetite",
+    "I do not feel like eating anything"
+   ]
+  },
+  "dizziness": {
+   "name": "Dizziness",
+   "terms": [
+    "dizzy",
+    "dizziness",
+    "giddy",
+    "giddiness",
+    "lightheaded",
+    "vertigo"
+   ],
+   "exemplars": [
+    "I feel dizzy",
+    "my head is spinning"
+   ]
+  },
+  "animal_bite": {
+   "name": "Animal bite",
+   "terms": [
+    "dog bite",
+    "bitten by dog",
+    "dog bit",
+    "monkey bite",
+    "animal bite",
+    "bitten by"
+   ],
+   "exemplars": [
+    "an animal bit me",
+    "I have a dog bite wound"
+   ]
+  },
+  "sleep_disturbance": {
+   "name": "Sleep disturbance",
+   "terms": [
+    "cannot sleep",
+    "unable to sleep",
+    "insomnia",
+    "sleepless",
+    "not able to sleep",
+    "disturbed sleep"
+   ],
+   "exemplars": [
+    "I am unable to sleep at night",
+    "my sleep keeps getting disturbed"
+   ]
+  },
+  "chest_pain": {
+   "name": "Chest pain / tightness",
+   "terms": [
+    "chest pain",
+    "chest tightness",
+    "pain in chest",
+    "tightness in chest"
+   ],
+   "exemplars": [
+    "I have pain and tightness in my chest"
+   ]
+  }
+ },
+ "hazards": {
+  "water_contamination": {
+   "name": "Drinking-water contamination",
+   "terms": [
+    "contaminated water",
+    "dirty water",
+    "polluted water",
+    "sewage mix water",
+    "water contamination",
+    "brown water",
+    "muddy water",
+    "foul smell water",
+    "water smell bad",
+    "water smell foul",
+    "water not clean",
+    "unsafe drinking water",
+    "worm in water",
+    "water dirty",
+    "water contaminated"
+   ],
+   "exemplars": [
+    "the drinking water supplied to our homes is contaminated",
+    "tap water is discoloured and smells bad",
+    "sewage is getting into the drinking water pipeline"
+   ],
+   "resource": "drinking water"
+  },
+  "sewage_overflow": {
+   "name": "Sewage overflow / drain blockage",
+   "terms": [
+    "sewage",
+    "sewer",
+    "sewage overflow",
+    "drain overflow",
+    "gutter overflow",
+    "overflow drain",
+    "blocked drain",
+    "open drain",
+    "manhole overflow",
+    "drain choke"
+   ],
+   "exemplars": [
+    "sewage is overflowing onto the road",
+    "a blocked drain is spilling waste water",
+    "the sewer line has burst"
+   ],
+   "resource": "sanitation / drains"
+  },
+  "stagnant_water": {
+   "name": "Stagnant water",
+   "terms": [
+    "stagnant water",
+    "standing water",
+    "water stagnation",
+    "stagnate",
+    "water logged plot",
+    "water collect",
+    "stagnant pond",
+    "water stand"
+   ],
+   "exemplars": [
+    "water has been standing still for many days",
+    "a stagnant pool of water is not draining away"
+   ],
+   "resource": "standing water bodies"
+  },
+  "mosquito_breeding": {
+   "name": "Mosquito breeding",
+   "terms": [
+    "mosquito",
+    "mosquitoes",
+    "larva",
+    "mosquito breeding"
+   ],
+   "exemplars": [
+    "there are too many mosquitoes in our area",
+    "mosquito larvae are breeding near houses"
+   ],
+   "resource": "vector habitat"
+  },
+  "air_smoke": {
+   "name": "Smoke / air pollution",
+   "terms": [
+    "smoke",
+    "air pollution",
+    "polluted air",
+    "burning garbage",
+    "burning waste",
+    "burn plastic",
+    "toxic fume",
+    "fume",
+    "smog",
+    "chemical smell in air",
+    "emission"
+   ],
+   "exemplars": [
+    "thick smoke is polluting the air",
+    "a factory is releasing toxic fumes",
+    "waste is being burnt in the open"
+   ],
+   "resource": "ambient air"
+  },
+  "dust_pollution": {
+   "name": "Dust pollution",
+   "terms": [
+    "dust",
+    "dust pollution",
+    "construction dust",
+    "dusty"
+   ],
+   "exemplars": [
+    "clouds of dust from construction are filling the air",
+    "fine dust settles on everything"
+   ],
+   "resource": "ambient air"
+  },
+  "garbage_accumulation": {
+   "name": "Garbage accumulation",
+   "terms": [
+    "garbage",
+    "trash",
+    "rubbish",
+    "waste pile",
+    "garbage dump",
+    "garbage not collect",
+    "litter",
+    "solid waste"
+   ],
+   "exemplars": [
+    "garbage is piling up and rotting",
+    "solid waste has not been collected for days"
+   ],
+   "resource": "public space / solid waste"
+  },
+  "flooding": {
+   "name": "Flooding / waterlogging",
+   "terms": [
+    "flood",
+    "flooded",
+    "flood water",
+    "waterlogging",
+    "waterlogged",
+    "submerge",
+    "inundate"
+   ],
+   "exemplars": [
+    "the streets are flooded after heavy rain",
+    "our area is submerged under water"
+   ],
+   "resource": "roads and homes"
+  },
+  "damp_mould": {
+   "name": "Dampness and mould",
+   "terms": [
+    "mould",
+    "mold",
+    "damp",
+    "dampness",
+    "fungus",
+    "seepage on wall"
+   ],
+   "exemplars": [
+    "walls are damp and covered with mould",
+    "water seepage has caused fungus indoors"
+   ],
+   "resource": "indoor air / housing"
+  },
+  "stray_animals": {
+   "name": "Stray animal menace",
+   "terms": [
+    "stray dog",
+    "stray animal",
+    "dog menace",
+    "pack of dog",
+    "aggressive dog",
+    "monkey menace"
+   ],
+   "exemplars": [
+    "stray dogs are attacking people",
+    "aggressive animals are roaming the streets"
+   ],
+   "resource": "public safety"
+  },
+  "unsafe_food": {
+   "name": "Unhygienic food",
+   "terms": [
+    "stale food",
+    "unhygienic food",
+    "uncovered food",
+    "food stall dirty",
+    "spoiled food",
+    "rotten food",
+    "food with fly"
+   ],
+   "exemplars": [
+    "a food vendor is selling stale and unhygienic food",
+    "food is prepared in filthy conditions"
+   ],
+   "resource": "food supply"
+  },
+  "noise": {
+   "name": "Noise pollution",
+   "terms": [
+    "noise",
+    "loudspeaker",
+    "loud music",
+    "honking",
+    "noise pollution"
+   ],
+   "exemplars": [
+    "loud noise continues late into the night",
+    "loudspeakers are disturbing residents"
+   ],
+   "resource": "acoustic environment"
+  }
+ },
+ "health_none": [
+  "I want information about a health service",
+  "I am healthy and everything is fine",
+  "I injured myself while playing sports",
+  "I bought something at the shop",
+  "please tell me the office timings",
+  "my vehicle needs repair"
+ ],
+ "civic_none": [
+  "the streetlight is not working",
+  "there are potholes on the road",
+  "traffic congestion and illegal parking",
+  "public bench or gate is broken",
+  "problem with a tax bill or document",
+  "request for a new bus service",
+  "power cut in our colony",
+  "traffic signal is faulty"
+ ],
+ "pathways": [
+  {
+   "id": "waterborne",
+   "hazards": [
+    "water_contamination"
+   ],
+   "name": "Water-borne enteric illness",
+   "chain": [
+    "Contaminated drinking water",
+    "Ingestion of pathogens",
+    "Gastrointestinal infection"
+   ],
+   "conditions": "Acute diarrhoeal disease, cholera, typhoid",
+   "symptoms": {
+    "diarrhoea": 0.95,
+    "vomiting": 0.8,
+    "abdominal_pain": 0.7,
+    "nausea": 0.6,
+    "dehydration": 0.65,
+    "fever": 0.5,
+    "fatigue": 0.25,
+    "loss_of_appetite": 0.3,
+    "headache": 0.15
+   },
+   "lag_days": [
+    0,
+    21
+   ],
+   "radius_km": 1.0,
+   "health_text": "stomach and bowel illness with diarrhoea, vomiting, abdominal cramps and fever after drinking unsafe water",
+   "evidence": "Contaminated water and poor sanitation are linked to transmission of diarrhoea, cholera, dysentery, hepatitis A and typhoid.",
+   "source": {
+    "title": "WHO fact sheet: Drinking-water",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/drinking-water"
+   }
+  },
+  {
+   "id": "hepatitis",
+   "hazards": [
+    "water_contamination"
+   ],
+   "name": "Faecal-oral hepatitis",
+   "chain": [
+    "Faecally contaminated water",
+    "Ingestion of hepatitis A/E virus",
+    "Liver inflammation"
+   ],
+   "conditions": "Hepatitis A / E",
+   "symptoms": {
+    "jaundice": 0.95,
+    "loss_of_appetite": 0.5,
+    "nausea": 0.35,
+    "fatigue": 0.3,
+    "fever": 0.25
+   },
+   "lag_days": [
+    14,
+    50
+   ],
+   "radius_km": 1.2,
+   "health_text": "liver infection causing yellow eyes and skin, dark urine, loss of appetite and tiredness",
+   "evidence": "Hepatitis A spreads mainly when an uninfected person ingests food or water contaminated with the faeces of an infected person.",
+   "source": {
+    "title": "WHO fact sheet: Hepatitis A",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/hepatitis-a"
+   }
+  },
+  {
+   "id": "sanitation",
+   "hazards": [
+    "sewage_overflow"
+   ],
+   "name": "Sanitation-related illness",
+   "chain": [
+    "Sewage overflow",
+    "Faecal contact / contamination of water and food",
+    "Enteric or skin infection"
+   ],
+   "conditions": "Diarrhoeal disease, helminth and skin infections",
+   "symptoms": {
+    "diarrhoea": 0.8,
+    "vomiting": 0.6,
+    "abdominal_pain": 0.55,
+    "nausea": 0.5,
+    "fever": 0.4,
+    "itching": 0.35,
+    "rash": 0.3,
+    "jaundice": 0.4,
+    "dehydration": 0.4
+   },
+   "lag_days": [
+    0,
+    28
+   ],
+   "radius_km": 0.8,
+   "health_text": "gut infection with diarrhoea, vomiting and stomach pain from exposure to sewage",
+   "evidence": "Poor sanitation is linked to transmission of diarrhoeal diseases, typhoid, intestinal worm infections and other illness.",
+   "source": {
+    "title": "WHO fact sheet: Sanitation",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/sanitation"
+   }
+  },
+  {
+   "id": "vector",
+   "hazards": [
+    "stagnant_water",
+    "mosquito_breeding"
+   ],
+   "name": "Potential vector-borne illness",
+   "chain": [
+    "Stagnant water",
+    "Mosquito breeding",
+    "Mosquito bites",
+    "Potential vector-borne infection"
+   ],
+   "conditions": "Dengue, malaria, chikungunya",
+   "symptoms": {
+    "fever": 0.75,
+    "joint_body_pain": 0.7,
+    "chills": 0.7,
+    "rash": 0.5,
+    "headache": 0.4,
+    "fatigue": 0.2,
+    "nausea": 0.2,
+    "vomiting": 0.2
+   },
+   "lag_days": [
+    7,
+    35
+   ],
+   "radius_km": 0.8,
+   "health_text": "mosquito borne fever with chills, severe joint and body pain, headache and rash",
+   "evidence": "Aedes and Anopheles mosquitoes breed in water and transmit dengue, chikungunya and malaria.",
+   "source": {
+    "title": "WHO fact sheet: Vector-borne diseases",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/vector-borne-diseases"
+   }
+  },
+  {
+   "id": "air",
+   "hazards": [
+    "air_smoke",
+    "dust_pollution"
+   ],
+   "name": "Air-pollution respiratory effect",
+   "chain": [
+    "Smoke / particulate pollution",
+    "Inhalation",
+    "Airway and mucosal irritation"
+   ],
+   "conditions": "Acute respiratory irritation, asthma exacerbation",
+   "symptoms": {
+    "cough": 0.85,
+    "breathlessness": 0.85,
+    "wheezing": 0.85,
+    "sore_throat": 0.65,
+    "eye_irritation": 0.7,
+    "chest_pain": 0.5,
+    "sneezing": 0.45,
+    "headache": 0.25
+   },
+   "lag_days": [
+    0,
+    14
+   ],
+   "radius_km": 2.0,
+   "health_text": "respiratory irritation with coughing, breathing difficulty, wheezing, sore throat and burning eyes",
+   "evidence": "Air pollution is associated with respiratory disease and acute irritation of the airways; particulates aggravate asthma.",
+   "source": {
+    "title": "WHO fact sheet: Ambient (outdoor) air pollution",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/ambient-(outdoor)-air-quality-and-health"
+   }
+  },
+  {
+   "id": "waste",
+   "hazards": [
+    "garbage_accumulation"
+   ],
+   "name": "Solid-waste related exposure",
+   "chain": [
+    "Accumulated garbage",
+    "Flies, rodents and decomposition",
+    "Possible infection or irritation"
+   ],
+   "conditions": "Gastrointestinal infection, irritation",
+   "symptoms": {
+    "diarrhoea": 0.5,
+    "vomiting": 0.4,
+    "nausea": 0.55,
+    "fever": 0.35,
+    "itching": 0.3,
+    "abdominal_pain": 0.35,
+    "breathlessness": 0.25,
+    "headache": 0.25
+   },
+   "lag_days": [
+    0,
+    28
+   ],
+   "radius_km": 0.6,
+   "health_text": "nausea, stomach upset and diarrhoea linked to rotting waste, flies and rodents",
+   "evidence": "Unmanaged solid waste attracts disease vectors and can contaminate water, food and air.",
+   "source": {
+    "title": "WHO fact sheet: Sanitation (solid waste context)",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/sanitation"
+   }
+  },
+  {
+   "id": "flood",
+   "hazards": [
+    "flooding"
+   ],
+   "name": "Floodwater-related illness",
+   "chain": [
+    "Flooding / waterlogging",
+    "Wading and contaminated floodwater",
+    "Leptospira, enteric or skin infection"
+   ],
+   "conditions": "Leptospirosis, diarrhoeal disease, skin infection",
+   "symptoms": {
+    "fever": 0.6,
+    "itching": 0.65,
+    "rash": 0.6,
+    "diarrhoea": 0.6,
+    "joint_body_pain": 0.45,
+    "vomiting": 0.35,
+    "headache": 0.25,
+    "jaundice": 0.3,
+    "chills": 0.35
+   },
+   "lag_days": [
+    0,
+    30
+   ],
+   "radius_km": 1.0,
+   "health_text": "fever, muscle pain, skin rash, itching or diarrhoea after wading through flood water",
+   "evidence": "Floods increase the risk of water- and vector-borne diseases, including leptospirosis after contact with contaminated water.",
+   "source": {
+    "title": "WHO health topic: Floods",
+    "url": "https://www.who.int/health-topics/floods"
+   }
+  },
+  {
+   "id": "mould",
+   "hazards": [
+    "damp_mould"
+   ],
+   "name": "Dampness and mould effect",
+   "chain": [
+    "Damp indoor surfaces",
+    "Mould spores inhaled",
+    "Respiratory / allergic response"
+   ],
+   "conditions": "Allergy, asthma exacerbation",
+   "symptoms": {
+    "wheezing": 0.8,
+    "cough": 0.65,
+    "sneezing": 0.65,
+    "breathlessness": 0.65,
+    "sore_throat": 0.35,
+    "eye_irritation": 0.35,
+    "itching": 0.25
+   },
+   "lag_days": [
+    0,
+    45
+   ],
+   "radius_km": 0.25,
+   "health_text": "allergic cough, sneezing and wheezing indoors in a damp mouldy house",
+   "evidence": "WHO indoor air guidelines report that dampness and mould are associated with respiratory symptoms, allergy and asthma.",
+   "source": {
+    "title": "WHO guidelines for indoor air quality: dampness and mould (2009)",
+    "url": "https://www.who.int/publications/i/item/9789289041683"
+   }
+  },
+  {
+   "id": "bite",
+   "hazards": [
+    "stray_animals"
+   ],
+   "name": "Animal-bite injury and rabies risk",
+   "chain": [
+    "Stray animals",
+    "Bite or scratch",
+    "Injury and possible rabies exposure"
+   ],
+   "conditions": "Bite wound, rabies exposure (urgent care needed)",
+   "symptoms": {
+    "animal_bite": 0.98
+   },
+   "lag_days": [
+    0,
+    3
+   ],
+   "radius_km": 0.8,
+   "health_text": "injury after being bitten by a stray dog or other animal",
+   "evidence": "Dog bites are the main route of human rabies transmission; bites need prompt wound washing and post-exposure care.",
+   "source": {
+    "title": "WHO fact sheet: Rabies",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/rabies"
+   }
+  },
+  {
+   "id": "food",
+   "hazards": [
+    "unsafe_food"
+   ],
+   "name": "Food-borne illness",
+   "chain": [
+    "Unhygienic food",
+    "Ingestion of pathogens or toxins",
+    "Gastrointestinal illness"
+   ],
+   "conditions": "Food-borne disease",
+   "symptoms": {
+    "diarrhoea": 0.85,
+    "vomiting": 0.85,
+    "abdominal_pain": 0.7,
+    "nausea": 0.7,
+    "fever": 0.35,
+    "dehydration": 0.4
+   },
+   "lag_days": [
+    0,
+    7
+   ],
+   "radius_km": 0.8,
+   "health_text": "food poisoning with vomiting, diarrhoea and stomach cramps",
+   "evidence": "Unsafe food containing harmful bacteria, viruses, parasites or chemicals causes illness ranging from diarrhoea upwards.",
+   "source": {
+    "title": "WHO fact sheet: Food safety",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/food-safety"
+   }
+  },
+  {
+   "id": "noise",
+   "hazards": [
+    "noise"
+   ],
+   "name": "Environmental-noise effect",
+   "chain": [
+    "Persistent noise",
+    "Sleep disruption and stress",
+    "Health effects"
+   ],
+   "conditions": "Sleep disturbance, stress",
+   "symptoms": {
+    "sleep_disturbance": 0.9,
+    "headache": 0.45,
+    "fatigue": 0.3
+   },
+   "lag_days": [
+    0,
+    60
+   ],
+   "radius_km": 0.4,
+   "health_text": "poor sleep, headache and tiredness caused by persistent loud noise",
+   "evidence": "WHO environmental noise guidelines identify sleep disturbance and annoyance as effects of noise exposure.",
+   "source": {
+    "title": "WHO: Environmental noise guidelines for the European Region (2018)",
+    "url": "https://www.who.int/europe/publications/i/item/9789289053563"
+   }
+  }
+ ]
+}

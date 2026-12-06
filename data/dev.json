@@ -1,0 +1,283 @@
+{
+ "description": "Development set (SYNTHETIC) used only to choose thresholds.",
+ "health": [
+  {
+   "text": "I've got a fever and a bad cough since 2 days",
+   "symptoms": [
+    "fever",
+    "cough"
+   ],
+   "negated": [],
+   "duration_days": 2
+  },
+  {
+   "text": "Loose stools many times a day",
+   "symptoms": [
+    "diarrhoea"
+   ],
+   "negated": [],
+   "duration_days": null
+  },
+  {
+   "text": "I can't keep any food down, everything comes back out",
+   "symptoms": [
+    "vomiting"
+   ],
+   "negated": [],
+   "duration_days": null
+  },
+  {
+   "text": "My belly hurts a lot",
+   "symptoms": [
+    "abdominal_pain"
+   ],
+   "negated": [],
+   "duration_days": null
+  },
+  {
+   "text": "I am struggling to get air into my lungs",
+   "symptoms": [
+    "breathlessness"
+   ],
+   "negated": [],
+   "duration_days": null
+  },
+  {
+   "text": "no headache and no fever",
+   "symptoms": [],
+   "negated": [
+    "headache",
+    "fever"
+   ],
+   "duration_days": null
+  },
+  {
+   "text": "I don't have a rash but my eyes are watering and stinging",
+   "symptoms": [
+    "eye_irritation"
+   ],
+   "negated": [
+    "rash"
+   ],
+   "duration_days": null
+  },
+  {
+   "text": "Feeling exhausted and drained for a week",
+   "symptoms": [
+    "fatigue"
+   ],
+   "negated": [],
+   "duration_days": 7
+  },
+  {
+   "text": "My joints are so painful I can barely walk",
+   "symptoms": [
+    "joint_body_pain"
+   ],
+   "negated": [],
+   "duration_days": null
+  },
+  {
+   "text": "Red bumps have appeared all over my arms",
+   "symptoms": [
+    "rash"
+   ],
+   "negated": [],
+   "duration_days": null
+  },
+  {
+   "text": "I want to know the clinic opening hours",
+   "symptoms": [],
+   "negated": [],
+   "duration_days": null
+  },
+  {
+   "text": "Everything is fine at home",
+   "symptoms": [],
+   "negated": [],
+   "duration_days": null
+  },
+  {
+   "text": "I bought a new bicycle yesterday",
+   "symptoms": [],
+   "negated": [],
+   "duration_days": null
+  },
+  {
+   "text": "The room keeps spinning when I stand up",
+   "symptoms": [
+    "dizziness"
+   ],
+   "negated": [],
+   "duration_days": null
+  },
+  {
+   "text": "Shivers through the night",
+   "symptoms": [
+    "chills"
+   ],
+   "negated": [],
+   "duration_days": null
+  },
+  {
+   "text": "My skin is turning yellow",
+   "symptoms": [
+    "jaundice"
+   ],
+   "negated": [],
+   "duration_days": null
+  },
+  {
+   "text": "I have no appetite at all",
+   "symptoms": [
+    "loss_of_appetite"
+   ],
+   "negated": [],
+   "duration_days": null
+  },
+  {
+   "text": "Tightness and pain in my chest",
+   "symptoms": [
+    "chest_pain"
+   ],
+   "negated": [],
+   "duration_days": null
+  }
+ ],
+ "civic": [
+  {
+   "text": "Drinking water supply looks cloudy and tastes strange",
+   "hazards": [
+    "water_contamination"
+   ]
+  },
+  {
+   "text": "The sewer line burst and waste water is everywhere",
+   "hazards": [
+    "sewage_overflow"
+   ]
+  },
+  {
+   "text": "A puddle of old water never dries up behind the shops",
+   "hazards": [
+    "stagnant_water"
+   ]
+  },
+  {
+   "text": "Chimney smoke from the brick kiln is choking us",
+   "hazards": [
+    "air_smoke"
+   ]
+  },
+  {
+   "text": "Rubbish dumped on the corner is stinking",
+   "hazards": [
+    "garbage_accumulation"
+   ]
+  },
+  {
+   "text": "Streets are flooded and water entered the ground floor",
+   "hazards": [
+    "flooding"
+   ]
+  },
+  {
+   "text": "Dampness and fungus all over the ceiling",
+   "hazards": [
+    "damp_mould"
+   ]
+  },
+  {
+   "text": "The park gate lock is broken",
+   "hazards": []
+  },
+  {
+   "text": "Property tax bill has the wrong amount",
+   "hazards": []
+  },
+  {
+   "text": "Traffic jam near the flyover daily",
+   "hazards": []
+  },
+  {
+   "text": "Sweet shop is using stale ingredients and dirty utensils",
+   "hazards": [
+    "unsafe_food"
+   ]
+  },
+  {
+   "text": "Generator noise next door is deafening",
+   "hazards": [
+    "noise"
+   ]
+  },
+  {
+   "text": "Fine grit from the stone crusher settles everywhere",
+   "hazards": [
+    "dust_pollution"
+   ]
+  },
+  {
+   "text": "Please add a new bus route to our colony",
+   "hazards": []
+  }
+ ],
+ "pairs": [
+  {
+   "health": "Diarrhoea and nausea since morning",
+   "civic": "Dirty water is coming from the taps",
+   "km": 0.3,
+   "lag_days": 2,
+   "label": 1
+  },
+  {
+   "health": "Fever with body ache",
+   "civic": "Mosquitoes are breeding in the stagnant pond",
+   "km": 0.4,
+   "lag_days": 12,
+   "label": 1
+  },
+  {
+   "health": "Cough and sore throat",
+   "civic": "Garbage is being burnt and smoke is everywhere",
+   "km": 0.5,
+   "lag_days": 2,
+   "label": 1
+  },
+  {
+   "health": "Skin rash after wading",
+   "civic": "Our road is flooded",
+   "km": 0.2,
+   "lag_days": 3,
+   "label": 1
+  },
+  {
+   "health": "Cough and sore throat",
+   "civic": "Dirty water is coming from the taps",
+   "km": 0.3,
+   "lag_days": 2,
+   "label": 0
+  },
+  {
+   "health": "Diarrhoea and nausea since morning",
+   "civic": "The park gate lock is broken",
+   "km": 0.3,
+   "lag_days": 2,
+   "label": 0
+  },
+  {
+   "health": "I fell and hurt my elbow",
+   "civic": "Mosquitoes are breeding in the stagnant pond",
+   "km": 0.3,
+   "lag_days": 5,
+   "label": 0
+  },
+  {
+   "health": "Fever with body ache",
+   "civic": "Property tax bill has the wrong amount",
+   "km": 0.3,
+   "lag_days": 5,
+   "label": 0
+  }
+ ]
+}
